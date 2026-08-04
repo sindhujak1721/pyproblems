@@ -1,0 +1,192 @@
+# Get a number from user and add 2 to that number and print the result
+n=int(input("Enter a number:"))
+result=n+2
+print("result:",result)
+
+# Get a number from user and subtract 5 to that number and print the result
+n=int(input("Enter a number:"))
+result=n-5
+print("result:",result)
+
+# Get a number from user and multiply 3 to that number and print the result.
+n=int(input("Enter a number:"))
+result=n*3
+print("result:",result)
+
+# Get a number from user and divide by the number by 6 and print the quotient.
+n=int(input("Enter a number:"))
+quotient=n/6
+print("quotient:",quotient)
+
+# Get a number from user and divide by the number by 8 and print the remainder.
+n=int(input("Enter a number:"))
+remainder=n%8
+print("remainder:",remainder)
+
+# Get a two-digit number from user and print the one’s digit.
+n=int(input("Enter a two-digit number:"))
+ones=n%10
+print("one's digit:",ones)
+
+# Get a two-digit number from user and print the ten’s digit.
+n=int(input("Enter a two-digit number:"))
+tens=n//10
+print("ten's digit:",tens)
+
+# Get a three-digit number from user and print the one’s digit.
+x=int(input("Enter a three-digit number:"))
+y=x%10
+print("one's digit:",y)
+
+# Get a three-digit number from user and print the hundred’s digit.
+x=int(input("Enter a three-digit number:"))
+y=x//100
+print("hundred's digit:",y)
+
+# Get a three-digit number from user and print the ten’s digit
+x=int(input("Enter a three-digit number:"))
+y=(x//10)%10
+print("ten's digit:",y)
+
+# Get a two-digit number from user and print sum the digits.
+x=int(input("Enter a two-digit number:"))
+y=x%10
+z=x//10
+print("sum of digits:",y+z)
+
+# Get a three-digit number from user and print sum the digits
+x=int(input("Enter a three-digit number:"))
+a=x%10
+b=(x//10)%10
+c=x%10
+print("sum of digits:",a+b+c)
+
+# Get a two-digit number from user and print the reverse of the number.
+x=int(input("Enter a two-digit number:"))
+a=x//10
+b=x%10
+print("reverse of the number:",b*10+a)
+
+# Get a three-digit number from user and print the reverse of the number.
+x=int(input("Enter a three-digit number:"))
+a=x//100
+b=(x//10)%10
+c=x%10
+print("reverse of the number:",c*100+b*10+a)
+
+# Get a four-digit number from user and only reverse the first two digits of the number, then print the number.
+x=int(input("Enter a four-digit number:"))
+a=x//1000
+b=(x//100)%10
+c=(x//10)%10
+d=x%10
+print("reverse of the first two digits:",b*1000+a*100+c*10+d)
+
+# Get a four-digit number from user and only reverse the last two digits of the number, then print the number.
+x=int(input("Enter a four-digit number:"))
+a=x//1000
+b=(x//100)%10
+c=(x//10)%10
+d=x%10
+print("reverse of the last two digits:",a*1000+b*100+d*10+c)
+
+
+# Get a two-digit number from user and make the one’s digit as 0, then print it.
+x=int(input("Enter a two-digit number:"))
+y=(x//10)*10
+print(y)
+
+# Get a two-digit number from user and make the ten’s digit 1,then print it.
+x=int(input("Enter a two-digit number:"))
+y=(x%10)+10
+print(y)
+
+# Get a three-digit number from user and make the one’s digit as 2, then print it.
+x=int(input("Enter a three-digit number:"))
+y=(x//10)*10+2
+print(y)
+
+# Get a three-digit number from user and make the ten’s digit as 0, then print it.
+x=int(input("Enter a three-digit number:"))
+a=(x//100)
+b=(x%10)
+print(a*100+b)
+
+# Get a number from user and subtract 5 from that number if the number is odd, then print the result. Do not use “if”.
+x=int(input("Enter a number:"))
+y=x-(x%2)*5
+print(y)
+
+# Get a number from user and subtract 5 from that number if the number’s ten’s position digit is odd, then print the result. Do not use “if”
+x=int(input("Enter a number:"))
+y=x-(((x//10)%10)%2)*5
+print(y)
+
+# Get a two digit number from user and subtract 5 from thatnumber if the sum of the digits of the number is odd, then print the result. Do not use “if”
+x=int(input("Enter a two-digit number:"))
+a=x//10 
+b=x%10
+y=x-((a+b)%2)*5
+print(y)
+
+# Get a three-digit number from user and subtract 5 from thatnumber if one’s digit number and 100’s digit number are same, then print the result. Do not use “if”. 
+x=int(input("Enter a three-digit number:"))
+a=x//100
+b=x%10
+y=x-((a==b)*5)
+print(y)
+
+# Get a four-digit number from user and subtract 5 from thatnumber if ten’s digit position and 100’s digit position is same, then print the result. Do not use “if”. 
+x=int(input("Enter a four-digit number:"))
+a=(x//100)%10
+b=(x//10)%10
+y=x-((a==b)*5)
+print(y)
+
+# Get a two-digit number from user. If the sum of the digits is 10 then print “Success”, otherwise print “Failure”.
+x=int(input("Enter a two-digit number:"))
+a=x//10
+b=x%10
+if a+b==10:
+    print("Success")
+else:
+    print("Failure")
+
+# Get a three-digit number from user. If the sum of the digits is 10 then print “Success”, otherwise print “Failure”
+x=int(input("Enter a three-digit number:"))
+a=x//100
+b=(x//10)%10
+c=x%10
+if a+b+c==10:
+    print("Success")
+else:
+    print("Failure")
+
+# Get a three-digit number from user. If the sum of the one’s digit and hundred’s digit is less than 10, then print “Success”, otherwise print“Failure”
+x=int(input("Enter a three-digit number:"))
+a=x//100
+b=x%10
+if a+b<10:
+    print("Success")
+else:
+    print("Failure")
+
+# Get a four-digit number from user. If the sum of the ten’s digit and hundred’s digit is greater than 10, then print “Success”, otherwise print “Failure”.
+x=int(input("Enter a four-digit number:"))
+a=(x//100)%10
+b=(x//10)%10
+if a+b>10:
+    print("Success")
+else:
+    print("Failure")
+
+# Get a four-digit number from user. If the sum of the ten’s digit and hundred’s digit is equal to 10, and one of the digits is more than 7 then print “Success”, otherwise print “Failure”. 
+x=int(input("Enter a four-digit number:"))
+a=(x//100)%10
+b=(x//10)%10
+if a+b==10 and (a>7 or b>7):
+    print("Success")
+else:
+    print("Failure")
+
+
